@@ -1,0 +1,24 @@
+# 配置（含 Cookie / sessionid，绝对不能提交）
+yuketang_config.py
+
+# HAR 文件含完整会话 Cookie，禁止提交
+data/*.har
+data/quiz_images.txt
+
+# 生成产物（可能涉及版权）
+output/
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
